@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36408.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MultithreadingD", "MultithreadingD\MultithreadingD.csproj", "{6ED9CAA0-7F68-4129-82FB-21A574B264DE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6ED9CAA0-7F68-4129-82FB-21A574B264DE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6ED9CAA0-7F68-4129-82FB-21A574B264DE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6ED9CAA0-7F68-4129-82FB-21A574B264DE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6ED9CAA0-7F68-4129-82FB-21A574B264DE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2965FA47-D287-4CEA-B63A-342FF1718475}
+	EndGlobalSection
+EndGlobal
